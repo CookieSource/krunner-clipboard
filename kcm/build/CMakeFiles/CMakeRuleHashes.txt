@@ -1,0 +1,6 @@
+# Hashes of file build rules.
+a97d8efc239ee14587b9e0ccbabef15b CMakeFiles/fetch-translations
+6cac0d18a4695d6c2674ffd528ce27a2 CMakeFiles/kcm_krunner_clipboard_autogen
+1dd13275dba48e22a07ddc1aad679dd3 CMakeFiles/uninstall
+4b2b938ba81ce5dd497cd1ccb0ef19c6 kcm_krunner_clipboard_autogen/timestamp
+ca88dfdec118d302c18df5cff06fd5e2 releaseme

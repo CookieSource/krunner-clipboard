@@ -1,0 +1,12 @@
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/uninstall.dir
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/fetch-translations.dir
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/kcm_krunner_clipboard.dir
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/test.dir
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/edit_cache.dir
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/rebuild_cache.dir
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/list_install_components.dir
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/install.dir
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/install/local.dir
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/install/strip.dir
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/kcm_krunner_clipboard_autogen_timestamp_deps.dir
+/home/alice/Documents/GitHub/krunner/clipboard/kcm/build/CMakeFiles/kcm_krunner_clipboard_autogen.dir

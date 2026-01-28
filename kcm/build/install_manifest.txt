@@ -1,0 +1,1 @@
+/home/alice/.local/lib/qt6/plugins/kf6/krunner/kcms/kcm_krunner_clipboard.so

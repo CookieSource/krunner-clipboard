@@ -1,0 +1,19 @@
+[Desktop Entry]
+Name=Clipboard History
+Comment=Search and reuse Klipper clipboard entries
+Type=Service
+Icon=edit-paste
+X-KDE-ServiceTypes=Plasma/Runner
+X-KDE-PluginInfo-Name=clipboard
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-License=MIT
+X-KDE-PluginInfo-EnabledByDefault=true
+X-KDE-ConfigModule=kf6/krunner/kcms/kcm_krunner_clipboard
+X-Plasma-API=DBus2
+X-Plasma-DBusRunner-Service=org.kde.krunner.clipboard
+X-Plasma-DBusRunner-Path=/ClipboardRunner
+X-Plasma-Request-Actions-Once=true
+X-Plasma-Runner-Min-Letter-Count=1
+X-Runner-DefaultTriggerWords=clip
+X-Plasma-Runner-Syntaxes=:q:
+X-Plasma-Runner-Syntax-Descriptions=Clipboard history search for :q:

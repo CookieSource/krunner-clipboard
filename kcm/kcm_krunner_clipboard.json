@@ -1,0 +1,9 @@
+{
+  "KPlugin": {
+    "Id": "kcm_krunner_clipboard",
+    "Name": "Clipboard Runner",
+    "Description": "Configure trigger words for the clipboard runner",
+    "Version": "1.0",
+    "License": "MIT"
+  }
+}

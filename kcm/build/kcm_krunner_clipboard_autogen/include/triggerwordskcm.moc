@@ -1,0 +1,224 @@
+/****************************************************************************
+** Meta object code from reading C++ file 'triggerwordskcm.cpp'
+**
+** Created by: The Qt Meta Object Compiler version 69 (Qt 6.10.1)
+**
+** WARNING! All changes made in this file will be lost!
+*****************************************************************************/
+
+#include <QtCore/qmetatype.h>
+#include <QtCore/qplugin.h>
+
+#include <QtCore/qtmochelpers.h>
+
+#include <memory>
+
+
+#include <QtCore/qxptype_traits.h>
+#if !defined(Q_MOC_OUTPUT_REVISION)
+#error "The header file 'triggerwordskcm.cpp' doesn't include <QObject>."
+#elif Q_MOC_OUTPUT_REVISION != 69
+#error "This file was generated using the moc from 6.10.1. It"
+#error "cannot be used with the include files from this version of Qt."
+#error "(The moc has changed too much.)"
+#endif
+
+#ifndef Q_CONSTINIT
+#define Q_CONSTINIT
+#endif
+
+QT_WARNING_PUSH
+QT_WARNING_DISABLE_DEPRECATED
+QT_WARNING_DISABLE_GCC("-Wuseless-cast")
+namespace {
+struct qt_meta_tag_ZN15TriggerWordsKcmE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto TriggerWordsKcm::qt_create_metaobjectdata<qt_meta_tag_ZN15TriggerWordsKcmE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "TriggerWordsKcm"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<TriggerWordsKcm, qt_meta_tag_ZN15TriggerWordsKcmE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject TriggerWordsKcm::staticMetaObject = { {
+    QMetaObject::SuperData::link<KCModule::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN15TriggerWordsKcmE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN15TriggerWordsKcmE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN15TriggerWordsKcmE_t>.metaTypes,
+    nullptr
+} };
+
+void TriggerWordsKcm::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<TriggerWordsKcm *>(_o);
+    (void)_t;
+    (void)_c;
+    (void)_id;
+    (void)_a;
+}
+
+const QMetaObject *TriggerWordsKcm::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *TriggerWordsKcm::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN15TriggerWordsKcmE_t>.strings))
+        return static_cast<void*>(this);
+    return KCModule::qt_metacast(_clname);
+}
+
+int TriggerWordsKcm::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = KCModule::qt_metacall(_c, _id, _a);
+    return _id;
+}
+namespace {
+struct qt_meta_tag_ZN29kcm_krunner_clipboard_factoryE_t {};
+} // unnamed namespace
+
+template <> constexpr inline auto kcm_krunner_clipboard_factory::qt_create_metaobjectdata<qt_meta_tag_ZN29kcm_krunner_clipboard_factoryE_t>()
+{
+    namespace QMC = QtMocConstants;
+    QtMocHelpers::StringRefStorage qt_stringData {
+        "kcm_krunner_clipboard_factory"
+    };
+
+    QtMocHelpers::UintData qt_methods {
+    };
+    QtMocHelpers::UintData qt_properties {
+    };
+    QtMocHelpers::UintData qt_enums {
+    };
+    return QtMocHelpers::metaObjectData<kcm_krunner_clipboard_factory, qt_meta_tag_ZN29kcm_krunner_clipboard_factoryE_t>(QMC::MetaObjectFlag{}, qt_stringData,
+            qt_methods, qt_properties, qt_enums);
+}
+Q_CONSTINIT const QMetaObject kcm_krunner_clipboard_factory::staticMetaObject = { {
+    QMetaObject::SuperData::link<KPluginFactory::staticMetaObject>(),
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN29kcm_krunner_clipboard_factoryE_t>.stringdata,
+    qt_staticMetaObjectStaticContent<qt_meta_tag_ZN29kcm_krunner_clipboard_factoryE_t>.data,
+    qt_static_metacall,
+    nullptr,
+    qt_staticMetaObjectRelocatingContent<qt_meta_tag_ZN29kcm_krunner_clipboard_factoryE_t>.metaTypes,
+    nullptr
+} };
+
+void kcm_krunner_clipboard_factory::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, void **_a)
+{
+    auto *_t = static_cast<kcm_krunner_clipboard_factory *>(_o);
+    (void)_t;
+    (void)_c;
+    (void)_id;
+    (void)_a;
+}
+
+const QMetaObject *kcm_krunner_clipboard_factory::metaObject() const
+{
+    return QObject::d_ptr->metaObject ? QObject::d_ptr->dynamicMetaObject() : &staticMetaObject;
+}
+
+void *kcm_krunner_clipboard_factory::qt_metacast(const char *_clname)
+{
+    if (!_clname) return nullptr;
+    if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN29kcm_krunner_clipboard_factoryE_t>.strings))
+        return static_cast<void*>(this);
+    if (!strcmp(_clname, "org.kde.KPluginFactory"))
+        return static_cast< KPluginFactory*>(this);
+    return KPluginFactory::qt_metacast(_clname);
+}
+
+int kcm_krunner_clipboard_factory::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
+{
+    _id = KPluginFactory::qt_metacall(_c, _id, _a);
+    return _id;
+}
+
+#ifdef QT_MOC_EXPORT_PLUGIN_V2
+static constexpr unsigned char qt_pluginMetaDataV2_kcm_krunner_clipboard_factory[] = {
+    0xbf, 
+    // "IID"
+    0x02,  0x76,  'o',  'r',  'g',  '.',  'k',  'd', 
+    'e',  '.',  'K',  'P',  'l',  'u',  'g',  'i', 
+    'n',  'F',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "className"
+    0x03,  0x78,  0x1d,  'k',  'c',  'm',  '_',  'k', 
+    'r',  'u',  'n',  'n',  'e',  'r',  '_',  'c', 
+    'l',  'i',  'p',  'b',  'o',  'a',  'r',  'd', 
+    '_',  'f',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "MetaData"
+    0x04,  0xa1,  0x67,  'K',  'P',  'l',  'u',  'g', 
+    'i',  'n',  0xa5,  0x6b,  'D',  'e',  's',  'c', 
+    'r',  'i',  'p',  't',  'i',  'o',  'n',  0x78, 
+    0x30,  'C',  'o',  'n',  'f',  'i',  'g',  'u', 
+    'r',  'e',  ' ',  't',  'r',  'i',  'g',  'g', 
+    'e',  'r',  ' ',  'w',  'o',  'r',  'd',  's', 
+    ' ',  'f',  'o',  'r',  ' ',  't',  'h',  'e', 
+    ' ',  'c',  'l',  'i',  'p',  'b',  'o',  'a', 
+    'r',  'd',  ' ',  'r',  'u',  'n',  'n',  'e', 
+    'r',  0x62,  'I',  'd',  0x75,  'k',  'c',  'm', 
+    '_',  'k',  'r',  'u',  'n',  'n',  'e',  'r', 
+    '_',  'c',  'l',  'i',  'p',  'b',  'o',  'a', 
+    'r',  'd',  0x67,  'L',  'i',  'c',  'e',  'n', 
+    's',  'e',  0x63,  'M',  'I',  'T',  0x64,  'N', 
+    'a',  'm',  'e',  0x70,  'C',  'l',  'i',  'p', 
+    'b',  'o',  'a',  'r',  'd',  ' ',  'R',  'u', 
+    'n',  'n',  'e',  'r',  0x67,  'V',  'e',  'r', 
+    's',  'i',  'o',  'n',  0x63,  '1',  '.',  '0', 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN_V2(kcm_krunner_clipboard_factory, kcm_krunner_clipboard_factory, qt_pluginMetaDataV2_kcm_krunner_clipboard_factory)
+#else
+QT_PLUGIN_METADATA_SECTION
+Q_CONSTINIT static constexpr unsigned char qt_pluginMetaData_kcm_krunner_clipboard_factory[] = {
+    'Q', 'T', 'M', 'E', 'T', 'A', 'D', 'A', 'T', 'A', ' ', '!',
+    // metadata version, Qt version, architectural requirements
+    0, QT_VERSION_MAJOR, QT_VERSION_MINOR, qPluginArchRequirements(),
+    0xbf, 
+    // "IID"
+    0x02,  0x76,  'o',  'r',  'g',  '.',  'k',  'd', 
+    'e',  '.',  'K',  'P',  'l',  'u',  'g',  'i', 
+    'n',  'F',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "className"
+    0x03,  0x78,  0x1d,  'k',  'c',  'm',  '_',  'k', 
+    'r',  'u',  'n',  'n',  'e',  'r',  '_',  'c', 
+    'l',  'i',  'p',  'b',  'o',  'a',  'r',  'd', 
+    '_',  'f',  'a',  'c',  't',  'o',  'r',  'y', 
+    // "MetaData"
+    0x04,  0xa1,  0x67,  'K',  'P',  'l',  'u',  'g', 
+    'i',  'n',  0xa5,  0x6b,  'D',  'e',  's',  'c', 
+    'r',  'i',  'p',  't',  'i',  'o',  'n',  0x78, 
+    0x30,  'C',  'o',  'n',  'f',  'i',  'g',  'u', 
+    'r',  'e',  ' ',  't',  'r',  'i',  'g',  'g', 
+    'e',  'r',  ' ',  'w',  'o',  'r',  'd',  's', 
+    ' ',  'f',  'o',  'r',  ' ',  't',  'h',  'e', 
+    ' ',  'c',  'l',  'i',  'p',  'b',  'o',  'a', 
+    'r',  'd',  ' ',  'r',  'u',  'n',  'n',  'e', 
+    'r',  0x62,  'I',  'd',  0x75,  'k',  'c',  'm', 
+    '_',  'k',  'r',  'u',  'n',  'n',  'e',  'r', 
+    '_',  'c',  'l',  'i',  'p',  'b',  'o',  'a', 
+    'r',  'd',  0x67,  'L',  'i',  'c',  'e',  'n', 
+    's',  'e',  0x63,  'M',  'I',  'T',  0x64,  'N', 
+    'a',  'm',  'e',  0x70,  'C',  'l',  'i',  'p', 
+    'b',  'o',  'a',  'r',  'd',  ' ',  'R',  'u', 
+    'n',  'n',  'e',  'r',  0x67,  'V',  'e',  'r', 
+    's',  'i',  'o',  'n',  0x63,  '1',  '.',  '0', 
+    0xff, 
+};
+QT_MOC_EXPORT_PLUGIN(kcm_krunner_clipboard_factory, kcm_krunner_clipboard_factory)
+#endif  // QT_MOC_EXPORT_PLUGIN_V2
+
+QT_WARNING_POP
